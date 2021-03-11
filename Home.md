@@ -103,9 +103,9 @@ AS No Coverage
 
 #### A2
 
-Bounded rationality and bounded self-control.
-Biases in decision making: rules of thumb, anchoring, availability and social norms.
-The importance of altruism and perceptions of fairness.
+* Bounded rationality and bounded self-control.
+* Biases in decision making: rules of thumb, anchoring, availability and social norms.
+* The importance of altruism and perceptions of fairness.
 
 Students should appreciate that behavioural economists question the assumption of traditional economic theory that individuals are rational decision makers who endeavour to maximise their utility.
 They should understand some of the reasons why an individual’s economic decisions may be biased.
@@ -150,12 +150,12 @@ AS == A2
 
 #### AS and A2 Content
 
-Be able to calculate price, income and cross elasticities of demand.
-The relationship between income elasticity of demand and normal and inferior goods.
-The relationship between cross elasticity of demand and substitute and complementary goods.
-The relationships between price elasticity of demand and firms’ total revenue (total expenditure).
-The factors that influence these elasticities of demand.
-Students should be able to interpret numerical values of these elasticities of demand.
+* Be able to calculate price, income and cross elasticities of demand.
+* The relationship between income elasticity of demand and normal and inferior goods.
+* The relationship between cross elasticity of demand and substitute and complementary goods.
+* The relationships between price elasticity of demand and firms’ total revenue (total expenditure).
+* The factors that influence these elasticities of demand.
+* Students should be able to interpret numerical values of these elasticities of demand.
 
 ### The determinants of the supply of goods and services
 
@@ -444,26 +444,16 @@ AS No coverage
 #### A2
 
 
-The main characteristics of oligopolistic markets.
-
-Oligopolistic markets can be very different in relation to, for example, the number of firms, the degree of product differentiation and ease of entry.
-
-Oligopoly can be defined in terms of market structure or in terms of market conduct (behaviour).
-
-Concentration ratios and how to calculate a concentration ratio.
-
-The difference between collusive and non-collusive oligopoly.
-
-The difference between cooperation and collusion.
-
-The kinked demand curve model.
-
-The reasons for non-price competition, the operation of cartels, price leadership, price agreements, price wars and barriers to entry.
-
-The factors which influence prices, output, investment, expenditure on research and advertising in oligopolistic industries.
-
-The significance of interdependence and uncertainty in oligopoly.
-
+* The main characteristics of oligopolistic markets.
+* Oligopolistic markets can be very different in relation to, for example, the number of firms, the degree of product differentiation and ease of entry.
+* Oligopoly can be defined in terms of market structure or in terms of market conduct (behaviour).
+* Concentration ratios and how to calculate a concentration ratio.
+* The difference between collusive and non-collusive oligopoly.
+* The difference between cooperation and collusion.
+* The kinked demand curve model.
+* The reasons for non-price competition, the operation of cartels, price leadership, price agreements, price wars and barriers to entry.
+* The factors which influence prices, output, investment, expenditure on research and advertising in oligopolistic industries.
+* The significance of interdependence and uncertainty in oligopoly.
 The advantages and disadvantages of oligopoly.
 
 Students should be aware of the various factors which affect the behaviour and performance of firms in a variety of real world markets. The factors include different barriers to entry and the degree of concentration and product differentiation.
@@ -524,10 +514,11 @@ Students should recognise that many large firms compete vigorously with each oth
 
 #### A2
 
-Both the short-run and long-run benefits which are likely to result from competition.
-The process of creative destruction.
+* Both the short-run and long-run benefits which are likely to result from competition.
+* The process of creative destruction.
 
-Students should understand that if firms have monopoly power and are making large profits, over time there will be an incentive for new firms to enter the market and to innovate to overcome the existing barriers to entry. Students should understand that this process of creative destruction is a fundamental feature of the way in which competition operates in a market economy.
+Students should understand that if firms have monopoly power and are making large profits, over time there will be an incentive for new firms to enter the market and to innovate to overcome the existing barriers to entry. 
+Students should understand that this process of creative destruction is a fundamental feature of the way in which competition operates in a market economy.
 
 ### Contestable and non-contestable markets
 
@@ -550,16 +541,17 @@ John Quiggin articles on the non-evidence for Contestability?
 
 #### AS
 
-There is a range of market structures.
-Factors such as the number of firms, the degree of product differentiation and ease of entry are used to distinguish between different market structures.
+* There is a range of market structures.
+* Factors such as the number of firms, the degree of product differentiation and ease of entry are used to distinguish between different market structures.
 
 Students are not required to draw or use the traditional ‘theory of the firm’ diagrams.
 
 #### A2
 
-The difference between static efficiency and dynamic efficiency.
-The conditions required for productive efficiency (minimising average total costs) and allocative efficiency (price = marginal cost).
-Dynamic efficiency is influenced by, for example, research and development, investment in human and non-human capital and technological change.
+* The difference between static efficiency and dynamic efficiency.
+* The conditions required for productive efficiency (minimising average total costs) and allocative efficiency (price = marginal cost).
+* Dynamic efficiency is influenced by, for example, research and development, investment in human and non-human capital and technological change.
+
 Students should be able to apply efficiency concepts when comparing the performance of firms in markets with different structures. They should understand how conduct and performance indicators can be used to compare market structures.
 
 ### Consumer and producer surplus
@@ -569,8 +561,8 @@ AS No coverage
 
 #### A2
 
-Be able to apply these concepts when discussing economic efficiency and welfare issues, such as price discrimination and the dead-weight losses associated with monopoly.
-Diagrammatic analysis is expected.
+* Be able to apply these concepts when discussing economic efficiency and welfare issues, such as price discrimination and the dead-weight losses associated with monopoly.
+* Diagrammatic analysis is expected.
 
 ## The labour market
 
@@ -582,11 +574,11 @@ AS - 4.1.6.1
 
 #### A2
 
-The demand for a factor is derived from the demand for the product.
-The marginal productivity theory of the demand for labour.
-The demand curve for labour shows the relationship between the wage rate and number of workers employed.
-The causes of shifts in the demand curve for labour.
-The determinants of the elasticity of demand for labour.
+* The demand for a factor is derived from the demand for the product.
+* The marginal productivity theory of the demand for labour.
+* The demand curve for labour shows the relationship between the wage rate and number of workers employed.
+* The causes of shifts in the demand curve for labour.
+* The determinants of the elasticity of demand for labour.
 
 ###  Influences upon the supply of labour to different markets
 
@@ -594,11 +586,11 @@ A2 - 4.1.6.2
 
 #### A2
 
-The supply of labour to a particular occupation is influenced by monetary and non-monetary considerations.
-Non-monetary considerations include job satisfaction and dissatisfaction and working conditions.
-The supply curve for labour shows the relationship between the wage rate and number of workers willing to work in an occupation.
-The causes of shifts in the market supply curve for labour.
-Students will not be required to understand the determinants of an individual’s supply of labour or the backward-bending supply curve.
+* The supply of labour to a particular occupation is influenced by monetary and non-monetary considerations.
+* Non-monetary considerations include job satisfaction and dissatisfaction and working conditions.
+* The supply curve for labour shows the relationship between the wage rate and number of workers willing to work in an occupation.
+* The causes of shifts in the market supply curve for labour.
+* Students will not be required to understand the determinants of an individual’s supply of labour or the backward-bending supply curve.
 
 ###  The determination of relative wage rates and levels of employment in perfectly competitive labour markets
 
@@ -606,9 +598,9 @@ A2 - 4.1.6.3
 
 #### A2
 
-The economists’ model of wage determination in a perfectly competitive labour market.
-Role of market forces in determining relative wage rates.
-Students should appreciate that all real-world markets are imperfectly competitive to a greater or lesser extent.
+* The economists’ model of wage determination in a perfectly competitive labour market.
+* Role of market forces in determining relative wage rates.
+* Students should appreciate that all real-world markets are imperfectly competitive to a greater or lesser extent.
 
 ### The determination of relative wage rates and levels of employment in imperfectly competitive labour markets
 
@@ -616,9 +608,9 @@ A2 - 4.1.6.4
 
 #### A2
 
-How various factors such as monopsony power, trade unions and imperfect information contribute to imperfections in a labour market.
-How, in a monopsony labour market, the employer can use market power to reduce both the relative wage rate and the level of employment below those that would exist in a perfectly competitive labour market.
-The use of relevant diagrams is expected.
+* How various factors such as monopsony power, trade unions and imperfect information contribute to imperfections in a labour market.
+* How, in a monopsony labour market, the employer can use market power to reduce both the relative wage rate and the level of employment below those that would exist in a perfectly competitive labour market.
+* The use of relevant diagrams is expected.
 
 ### The Influence of trade unions in determining wages and levels of employment
 
@@ -626,26 +618,26 @@ A2 4.1.6.5
 
 #### A2
 
-The various factors that affect the ability of trade unions to influence wages and levels of employment in different labour markets.
-How wages and employment are likely to be affected by the introduction of a trade union into a previously perfectly competitive labour market and into a monopsony labour market.
-The use of relevant diagrams is expected.
+* The various factors that affect the ability of trade unions to influence wages and levels of employment in different labour markets.
+* How wages and employment are likely to be affected by the introduction of a trade union into a previously perfectly competitive labour market and into a monopsony labour market.
+* The use of relevant diagrams is expected.
 
 ### The National Minimum Wage
 
 - A2 4.1.6.6
 - No AS coverage
 
-The effects of a national minimum wage upon labour markets.
-The advantages and disadvantages of a national minimum wage.
+* The effects of a national minimum wage upon labour markets.
+* The advantages and disadvantages of a national minimum wage.
 
 ### Discrimination in the labour market
 
 - A2 4.1.6.7
 - No AS coverage
 
-The conditions necessary for wage discrimination.
-The impact of gender, ethnicity and other forms of discrimination on wages, levels and types of employment.
-Real-world examples should be used to illustrate wage discrimination.
+* The conditions necessary for wage discrimination.
+* The impact of gender, ethnicity and other forms of discrimination on wages, levels and types of employment.
+* Real-world examples should be used to illustrate wage discrimination.
 
 Students should be able to assess the advantages and disadvantages of wage discrimination for workers, employers and the economy as a whole.
 
@@ -658,18 +650,18 @@ AS: 3.1.5.7 An inequitable distribution of income and wealth
 
 #### AS
 
-In the absence of government intervention, the market mechanism is likely to result in a very unequal and inequitable distribution of income and wealth.
-In a market economy, an individual’s ability to consume goods and services depends upon their income and wealth and an inequitable distribution of income and wealth is likely to lead to a misallocation of resources and hence market failure.
-At AS, students are not expected to have an in-depth knowledge of the causes of inequality but they should be aware that progressive taxes and government spending are used to reduce inequality.
+* In the absence of government intervention, the market mechanism is likely to result in a very unequal and inequitable distribution of income and wealth.
+* In a market economy, an individual’s ability to consume goods and services depends upon their income and wealth and an inequitable distribution of income and wealth is likely to lead to a misallocation of resources and hence market failure.
+* At AS, students are not expected to have an in-depth knowledge of the causes of inequality but they should be aware that progressive taxes and government spending are used to reduce inequality.
 
 #### A2
 
-The difference between income and wealth.
-The various factors which influence the distribution of income and wealth.
-The difference between equality and equity in relation to the distribution of income and wealth.
-The Lorenz curve and Gini coefficient.
-The likely benefits and costs of more equal and more unequal distributions.
-Some knowledge of the distribution of household income and wealth in the United Kingdom is expected.
+* The difference between income and wealth.
+* The various factors which influence the distribution of income and wealth.
+* The difference between equality and equity in relation to the distribution of income and wealth.
+* The Lorenz curve and Gini coefficient.
+* The likely benefits and costs of more equal and more unequal distributions.
+* Some knowledge of the distribution of household income and wealth in the United Kingdom is expected.
 
 Students should understand that the degree of inequality can be measured but that whether or not a given distribution of income is equitable (fair and just) involves a value judgement.
 
@@ -703,13 +695,13 @@ A2 - 3.1.5.1
 
 #### A2 and AS
 
-The rationing, incentive and signalling functions of prices in allocating resources and coordinating the decisions of buyers and sellers in a market economy.
-The advantages and disadvantages of the price mechanism and of extending its use into new areas of activity.
-Students should understand how economic incentives influence what, how and for whom goods and services are produced.
+* The rationing, incentive and signalling functions of prices in allocating resources and coordinating the decisions of buyers and sellers in a market economy.
+* The advantages and disadvantages of the price mechanism and of extending its use into new areas of activity.
+* Students should understand how economic incentives influence what, how and for whom goods and services are produced.
 
 #### Added in A2
 
-Students should be able to assess the view that the price mechanism is an impersonal method of allocating resources.
+* Students should be able to assess the view that the price mechanism is an impersonal method of allocating resources.
 
 They should also be able to assess the view that introducing the price mechanism and markets into some fields of human activity may be undesirable and is likely to affect the nature of the activity, eg introducing a market for blood changes the nature of the transaction and the incentives involved.
 
