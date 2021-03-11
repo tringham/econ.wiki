@@ -74,6 +74,6 @@ The business faces problems from low morale and competitors who seem to be more 
 
 What should it do to improve things?
 
-You will each design a system, then attempt to persuade the other two to accept it.
+You will each design a system, then attempt to persuade us to accept it.
 
 They may want to negotiate things.
