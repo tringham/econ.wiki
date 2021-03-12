@@ -45,43 +45,40 @@ Remedies
 - Taxation
 -
 
-## Krugman
+## General Points elaborated
 
-1. Monopolistic competition is a market structure in which there are many competing producers, each producing a differentiated product, and there is free entry and exit in the long run.
-Product differentiation takes three main forms: by style or type, by location, or by quality.
-Products of competing sellers are considered imperfect substitutes, and each firm has its own downward­-­sloping demand curve and marginal revenue curve.
+1. Many competing producers, each producing a differentiated product, free entry and exit **in the long run**.
+2. Product differentiation: 
+    - by style or type
+    - by location
+    - by quality.
+3. Rival products are **imperfect** substitutes,
+4. Each firm has its own downward­-­sloping demand curve and marginal revenue curve.
+5. Short­-­run profits will attract entry of new firms.
+    - Each existing producer sees quantity fall
+    - So at any price demand curve shifts to the left.
+6. Short­-­run losses leads to exit by some firms. 
+    - This shifts the demand curve of others to the right.
+7. In the long run there is a zero­-­profit equilibrium
+8. There are zero (economic) profits in the industry.
+9. At this In long­-­run equilibrium:
+    - Firms sell at a price greater than MC. 
+    - They have excess capacity because they produce less than the minimum­-­cost
+    - Therefore they have higher costs than under PC. 
+10. Whether this is inefficient depends on the value consumers place on having a variety of products.
+11. Firms will always prefer to make an additional sale at the going price
+    - So advertise to increase demand
 
-2. Short­-­run profits will attract entry of new firms in the long run.
-This reduces the quantity each existing producer sells at any given price and shifts its demand curve to the left.
-Short­-­run losses will induce exit by some firms in the long run. This shifts the demand curve of each remaining firm to the right.
+Are advertising and brand names useful?
 
-3. In the long run, a monopolistically competitive industry is in zero­-­profit equilibrium: at its profit­-­maximizing quantity, the demand curve for each existing firm is tangent to its average total cost curve.
-There are zero profits in the industry and no entry or exit.
+- if they provide real information, yes.
+- If they just create market power, no.
 
-4. In long­-­run equilibrium, firms in a monopolistically competitive industry sell at a price greater than
-marginal cost. They also have excess capacity because they produce less than the minimum­- ­cost
-output; as a result, they have higher costs than firms in a perfectly competitive industry. Whether or not
-monopolistic competition is inefficient is ambiguous because consumers value the diversity of products
-that it creates.
+Likely to be elements of both
 
-5. A monopolistically competitive firm will always prefer to make an additional sale at the going
-price, so it will engage in advertising to increase demand for its product and enhance its market
-power. Advertising and brand names that provide useful information to consumers are economically valu-
-able. But they are economically wasteful when their only purpose is to create market power. In
-reality, advertising and brand names are likely to be some of both: economically valuable and economically wasteful.
-
+## Summary
 
 In the long­-­run equilibrium of a monopolistically competitive industry, there are many firms, each earning zero profit.
 Price exceeds marginal cost, so some mutually beneficial trades are unexploited.
 Monopolistically competitive firms have excess capacity because they do not minimize average total cost.
 But it is not clear that this is actually a source of inefficiency since consumers gain from product diversity.
-
-Advertising
-
-• In industries with product differentiation, firms advertise in order to increase the demand for their products.
-• Advertising is not a waste of resources when it gives consumers useful information about products.
-• Advertising that simply touts a product is harder to explain.
-Either consumers are irrational, or expensive advertising communicates that the firm’s products are of high quality.
-• Some firms create brand names.
-As with advertising, the economic value of brand names can be ambiguous.
-They convey real information when they assure consumers of the quality of a product.
