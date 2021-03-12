@@ -83,4 +83,5 @@ Likely to be elements of both
 * Monopolistically competitive firms have excess capacity because they do not minimize average total cost.
 * But it is not clear that this is actually a source of inefficiency since consumers gain from product diversity.
 
-
+[//]: # (This may be the most platform independent comment)
+[//]: # (This may be the most platform independent comment)
