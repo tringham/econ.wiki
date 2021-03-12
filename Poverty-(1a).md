@@ -4,9 +4,7 @@
 
 Total for this Essay 40 marks
 
-
-
-
+[Link to part 2](Poverty-(1a))
 
 Areas for discussion include:
 
