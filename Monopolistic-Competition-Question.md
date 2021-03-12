@@ -78,7 +78,9 @@ Likely to be elements of both
 
 ## Summary
 
-In the long­-­run equilibrium of a monopolistically competitive industry, there are many firms, each earning zero profit.
-Price exceeds marginal cost, so some mutually beneficial trades are unexploited.
-Monopolistically competitive firms have excess capacity because they do not minimize average total cost.
-But it is not clear that this is actually a source of inefficiency since consumers gain from product diversity.
+* In the long­-­run equilibrium of a monopolistically competitive industry, there are many firms, each earning zero profit.
+* Price exceeds marginal cost, so some mutually beneficial trades are unexploited.
+* Monopolistically competitive firms have excess capacity because they do not minimize average total cost.
+* But it is not clear that this is actually a source of inefficiency since consumers gain from product diversity.
+
+
