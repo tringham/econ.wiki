@@ -77,6 +77,8 @@ They did it in a really difficult place.
 
 Some are deliberate (like this) others just because of different standards.
 
+
+
 ### UK leaving EU
 
 Because the UK is no longer bound the same rules, EU standards do not apply.
@@ -90,7 +92,13 @@ In some case, UK products can no longer be legally sold in the EU.
 
 > Brussels has rejected UK requests to overturn an export ban on live shellfish including types of oysters, clams and mussels, escalating a dispute over seafood that has soured tense post-Brexit relations. 
 
+## State aid rules
 
+EU rules stop Governments from subsidising industries
+These rules no longer apply to the UK, but they're going to be mad if the UK does much
+
+Why would they be?
+Why might UK do it? 
 
 ## People
 
